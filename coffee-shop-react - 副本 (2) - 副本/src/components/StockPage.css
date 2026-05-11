@@ -1,0 +1,109 @@
+.stock-page {
+  padding: 20px;
+  background: #f6f7fb;
+  min-height: 100%;
+}
+.stock-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.stock-header h2 {
+  color: #2c3e50;
+  margin: 0;
+}
+.add-btn {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+/* 表单样式 */
+.stock-form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.stock-form h3 {
+  margin-top: 0;
+  color: #34495e;
+}
+.form-row {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+}
+.form-row label {
+  width: 80px;
+  font-weight: 500;
+}
+.form-row input {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+.form-btns {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+.form-btns button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.form-btns button[type="submit"] {
+  background: #27ae60;
+  color: white;
+}
+.form-btns button[type="button"] {
+  background: #bdc3c7;
+}
+/* 表格样式 */
+.stock-table-wrap {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.stock-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.stock-table th, .stock-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+.stock-table th {
+  background: #34495e;
+  color: white;
+}
+.warn-row {
+  background: #fff5f5;
+  color: #e74c3c;
+}
+.edit-btn {
+  background: #f39c12;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 3px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+.del-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+}

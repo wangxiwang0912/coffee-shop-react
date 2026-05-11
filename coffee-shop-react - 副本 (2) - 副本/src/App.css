@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  background: #2c3e50;
+  color: white;
+  padding: 16px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+}
+
+.sidenav {
+  width: 200px;
+  background: #34495e;
+  padding: 20px;
+}
+
+.sidenav a {
+  display:block;
+  color:white;
+  text-decoration:none;
+  margin:12px 0;
+  font-size:16px;
+}
+
+.sidenav a:hover{
+  background:#2c3e50;
+  padding:6px;
+  border-radius:4px;
+}
+
+.content{
+  flex:1;
+  padding:30px;
+  background:#f5f5f5;
+}
+
+.footer{
+  background:#2c3e50;
+  color:white;
+  text-align:center;
+  padding:12px;
+}
+
+/* 饮品菜单 2列整齐卡片 */
+.menu-page h2{
+  text-align:center;
+  margin-bottom:30px;
+  font-size:26px;
+}
+
+.drink-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:30px;
+  max-width:900px;
+  margin:0 auto;
+}
+
+.drink-card{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 2px 8px #ddd;
+}
+
+.drink-card img{
+  width:170px;
+  height:170px;
+  border-radius:8px;
+  object-fit:cover;
+  margin-bottom:12px;
+}
+
+.desc{
+  color:#666;
+  margin:8px 0;
+}
+
+.price{
+  font-size:22px;
+  color:red;
+  font-weight:bold;
+  margin:10px 0;
+}
+
+.add-btn{
+  background:#27ae60;
+  color:white;
+  border:none;
+  padding:8px 20px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* 购物车样式 */
+.cart-page h2{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.cart-item{
+  background:white;
+  max-width:700px;
+  margin:12px auto;
+  padding:16px;
+  border-radius:8px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.count-box button{
+  width:30px;
+  height:30px;
+  margin:0 8px;
+  cursor:pointer;
+}
+
+.del-btn{
+  background:red;
+  color:white;
+  border:none;
+  padding:6px 12px;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.total-text{
+  text-align:center;
+  margin-top:30px;
+  font-size:24px;
+  color:red;
+}
+
+.pay-main-btn{
+  background:#dc2626;
+  color:white;
+  border:none;
+  padding:12px 40px;
+  border-radius:6px;
+  font-size:17px;
+  cursor:pointer;
+}
